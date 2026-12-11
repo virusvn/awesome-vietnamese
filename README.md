@@ -116,3 +116,5 @@ Thứ tụ A-Z theo tên project
 - [UD_Vietnamese](https://github.com/UniversalDependencies/UD_Vietnamese-VTB) - Vietnamese Universal Dependency Treebank
 - [VIVOS](https://ailab.hcmus.edu.vn/vivos/) - a free Vietnamese speech corpus consisting of 15 hours of recording speech by AILab
 - [VNTQcorpus(big).txt](http://viet.jnlp.org/download-du-lieu-tu-vung-corpus) - 1.75 million sentences in news
+
+- [Health Vietnam](https://healthvietnam.com/) - Thư viện tri thức sức khỏe & y tế dựa trên bằng chứng khoa học (8 ngôn ngữ), kèm 16 công cụ tính chỉ số lâm sàng miễn phí chuẩn Việt Nam/WHO Châu Á (`/tools`) và OpenAPI 3.1 / MCP API công khai không cần auth (`/ai-agent`).
