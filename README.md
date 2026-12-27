@@ -94,6 +94,7 @@ Thứ tụ A-Z theo tên project
 ## Nguồn mở
 - [ibus-bamboo](https://github.com/BambooEngine/ibus-bamboo) [Linux] Bộ gõ được cập nhật thường xuyên và sửa nhiều lỗi thường gặp (lỗi gõ trong browser...)
 - [OpenKey](https://github.com/tuyenvm/OpenKey) [Win / Mac / Linux] Fork of Unikey
+- [VieLotus (SenBoard)](https://github.com/stevedat/VieLotus-IM) [Win / Mac / Linux] Bộ gõ tiếng Việt & đa ngôn ngữ dùng API chính thống (InputMethodKit, Pure TSF, IBus & Fcitx5), hỗ trợ song ngữ thông minh.
 - [NAKL](https://github.com/huyphan/NAKL) [Mac]
 
 ## Nguồn đóng
